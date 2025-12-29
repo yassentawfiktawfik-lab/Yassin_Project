@@ -1,0 +1,219 @@
+*{padding: 0px;
+margin: 0px;
+}
+.m{
+    display: flex;
+    justify-content: space-around;
+    align-items: baseline;
+    padding: 5px;
+}
+.n{
+    border-radius: 15px;
+    background-color: rgb(168, 127, 14);
+    padding: 10px;
+}
+p{
+    font-size: x-large;
+}
+.l{
+   background-image: url(https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg);
+    height: 100vh;
+width: 100%;
+background-size: cover;
+background-repeat: no-repeat;
+}.b{
+    color: rgb(168, 127, 14);
+    font-size: 50px;
+     font-family: "Dancing Script", cursive;
+}.l{
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+.hj{
+    text-align: center;
+    background-color: rgb(143, 94, 4);
+    color: aliceblue;
+    padding: 10px;
+    font-size: 50px;
+}.kitkat{
+display: flex;
+justify-content: space-around;
+text-align: center;
+background-color: rgb(143, 94, 4);
+color: aliceblue;
+padding: 10px;
+}
+.c1,.c2,.c3,.c4{
+    padding: 10px;
+    text-align: center;
+    border: 2px black solid;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px 5px rgba(238, 171, 83, 0.856);
+    background-color: beige;
+    margin: 15px;
+    color: black;
+
+}
+
+
+.et{
+    font-size: 57px;
+}.poi{
+    font-size: 29px;
+}
+
+.big{
+    display: flex;
+    justify-content: space-around;
+align-items: center;
+}
+
+.kj{
+    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAA1BMVEVvTjcytnZDAAAASElEQVR4nO3BgQAAAADDoPlTX+AIVQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwDcaiAAFXD1ujAAAAAElFTkSuQmCC);
+height:70vh;
+width: 35%;
+background-size: cover;
+background-repeat: no-repeat;
+text-align: center;
+}.no{
+
+background-image: url(https://images.pexels.com/photos/1907071/pexels-photo-1907071.jpeg); 
+   height: 70vh;
+width: 30%;
+background-size: cover;
+background-repeat: no-repeat;
+}.yes{
+background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT935dA4WNyZeNFD7g7TBfTj9kZrHncuBL6mA&s);
+height: 70vh;
+width: 35%;
+background-size: cover;
+background-repeat: no-repeat;
+text-align: center;
+}
+button{
+    border-radius: 15px;
+    background-color: rgb(143, 94, 4);
+    font-size: 25px;
+    padding: 5px;
+    padding: 10px;
+}
+.lllllllll{
+    font-size: 55px;
+}
+.visit{
+    display: flex;
+    justify-content: space-evenly;
+   
+}
+.parent{
+    text-align: center;
+}
+.pord button{
+    border-radius: 15px;
+    background-color: rgb(143, 94, 4);
+    font-size: 25px;
+    padding: 5px;
+    padding: 10px;
+}
+.ko0{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+.morning{
+    text-align: center;
+}
+
+.morning h1 {
+    font-size:50px ;
+}
+
+.morning h2{
+    font-size: 35px;
+}
+.mj01{
+font-size:20PX;
+}
+.pollly{
+   display: flex;
+   justify-content: space-around;
+}
+.visit{
+    padding: 20px 0px;
+}
+.i1{
+    margin: 5px;
+    width: 200px;
+
+}
+
+.i1 img{
+    width: 100%;
+    height: 300px;
+    border-radius: 5px;
+    box-shadow: 5px 5px 10px 3px rgba(105, 87, 4, 0.651);
+
+}
+
+.i2 img{
+    width: 100%;
+    height: 300px;
+     border-radius: 5px;
+    box-shadow: 5px 5px 10px 3px rgba(105, 87, 4, 0.651);
+
+
+}
+
+.i3 img{
+    width: 100%;
+    height: 300px;
+     border-radius: 5px;
+    box-shadow: 5px 5px 10px 3px rgba(105, 87, 4, 0.651);
+
+
+}
+.i2{
+    margin: 5px;
+     width: 200px;
+}
+.i3{
+    margin: 5px;
+     width: 200px;
+}
+.bog{
+background-image: url(https://images.pexels.com/photos/302898/pexels-photo-302898.jpeg);
+    height: 100vh;
+width: 100%;
+background-size: cover;
+background-repeat: no-repeat;
+color: rgb(252, 246, 252);
+text-align: center;
+
+}
+.bog h1{
+    font-size: 50px;
+    padding: 10px;
+    margin: 10px;
+}
+.bog p{
+    margin: 10px;
+}
+.kop{
+display: flex;
+justify-content: space-around;
+background-color: rgba(219, 163, 8, 0.288);
+padding: 10px;
+}
+
+.k16 button{
+    background-color: rgb(143, 94, 4);
+    color: black;
+}
+.ty{
+color: black;
+background-color: rgb(255, 140, 0);
+}
+.nmmn{
+    text-align: center;
+}
